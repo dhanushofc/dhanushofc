@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://portfolio-eta-woad-62.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0969DA?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/dhanush-ginkala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:dhanushhyd25@gmail.com"><img src="https://img.shields.io/badge/Email-1F2328?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="mailto:dhanush4edu@gmail.com"><img src="https://img.shields.io/badge/Email-1F2328?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 </p>
 
 ## About
