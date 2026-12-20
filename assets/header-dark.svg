@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="Dhanush Ginkala — Building reliable forecasting, computer vision, and applied ML systems.">
+  <title>Dhanush Ginkala</title>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <linearGradient id="curve-fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="75%" stop-color="#a371f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="area-fade-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.0"/>
+    </linearGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="839" height="175" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Background -->
+    <rect x="0" y="0" width="840" height="176" fill="url(#bg-dark)"/>
+
+    <!-- Subtle editorial grid on right -->
+    <g stroke="#21262d" stroke-width="1" opacity="0.65">
+      <line x1="560" y1="0" x2="560" y2="176"/>
+      <line x1="630" y1="0" x2="630" y2="176"/>
+      <line x1="700" y1="0" x2="700" y2="176"/>
+      <line x1="770" y1="0" x2="770" y2="176"/>
+      <line x1="540" y1="44" x2="840" y2="44"/>
+      <line x1="540" y1="88" x2="840" y2="88"/>
+      <line x1="540" y1="132" x2="840" y2="132"/>
+    </g>
+
+    <!-- Restrained time-series signal & forecast curve (nod to SST forecasting) -->
+    <path d="M510 132 C540 124, 558 102, 585 108 C612 114, 628 74, 656 80 C684 86, 700 54, 728 60 C756 66, 782 40, 825 46 L840 48 L840 176 L510 176 Z" fill="url(#area-fade-dark)"/>
+    <path d="M510 132 C540 124, 558 102, 585 108 C612 114, 628 74, 656 80 C684 86, 700 54, 728 60" fill="none" stroke="url(#curve-fade-dark)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M728 60 C756 66, 782 40, 825 46 L840 48" fill="none" stroke="#a371f7" stroke-width="1.75" stroke-dasharray="4 4" opacity="0.65"/>
+
+    <!-- Forecast horizon marker & subtle nodes -->
+    <line x1="728" y1="28" x2="728" y2="148" stroke="#30363d" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="656" cy="80" r="3" fill="#58a6ff" opacity="0.75"/>
+    <circle cx="728" cy="60" r="3.5" fill="#0d1117" stroke="#a371f7" stroke-width="2"/>
+    <circle cx="792" cy="48" r="2.5" fill="#a371f7" opacity="0.65"/>
+
+    <!-- Left accent rail -->
+    <rect x="0" y="0" width="4" height="176" fill="url(#accent-dark)"/>
+
+    <!-- Typography -->
+    <text x="44" y="54" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">AI / ML  ·  TIME-SERIES  ·  APPLIED RESEARCH</text>
+    <rect x="44" y="66" width="44" height="2.5" rx="1.25" fill="url(#accent-dark)"/>
+    <text x="44" y="112" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Dhanush Ginkala</text>
+    <text x="44" y="140" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Building reliable forecasting, computer vision, and applied ML systems.</text>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="0.5" y="0.5" width="839" height="175" rx="12" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
